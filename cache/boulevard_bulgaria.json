@@ -1,14 +1,6 @@
 {
-    "etag": "W/\"0fd117353fbf7d681e828d6a25cae052\"",
+    "etag": "W/\"1167c0ebfa6737350e4dab4d875fa3a0\"",
     "entry_ids": [
-        "tag:boulevardbulgaria.bg,2005:Article/49430",
-        "tag:boulevardbulgaria.bg,2005:Article/49431",
-        "tag:boulevardbulgaria.bg,2005:Article/49432",
-        "tag:boulevardbulgaria.bg,2005:Article/49433",
-        "tag:boulevardbulgaria.bg,2005:Article/49434",
-        "tag:boulevardbulgaria.bg,2005:Article/49435",
-        "tag:boulevardbulgaria.bg,2005:Article/49436",
-        "tag:boulevardbulgaria.bg,2005:Article/49437",
         "tag:boulevardbulgaria.bg,2005:Article/49521",
         "tag:boulevardbulgaria.bg,2005:Article/49522",
         "tag:boulevardbulgaria.bg,2005:Article/49523",
@@ -1000,6 +992,14 @@
         "tag:boulevardbulgaria.bg,2005:Article/50670",
         "tag:boulevardbulgaria.bg,2005:Article/50671",
         "tag:boulevardbulgaria.bg,2005:Article/50672",
-        "tag:boulevardbulgaria.bg,2005:Article/50673"
+        "tag:boulevardbulgaria.bg,2005:Article/50673",
+        "tag:boulevardbulgaria.bg,2005:Article/50674",
+        "tag:boulevardbulgaria.bg,2005:Article/50675",
+        "tag:boulevardbulgaria.bg,2005:Article/50677",
+        "tag:boulevardbulgaria.bg,2005:Article/50678",
+        "tag:boulevardbulgaria.bg,2005:Article/50676",
+        "tag:boulevardbulgaria.bg,2005:Article/50679",
+        "tag:boulevardbulgaria.bg,2005:Article/50680",
+        "tag:boulevardbulgaria.bg,2005:Article/50681"
     ]
 }
